@@ -1,7 +1,7 @@
 # 🛰️ Satellite Image Change Classification
 
 **🥈2nd place out of 50 teams** — Kaggle competition on multi-class classification of urban change types from satellite imagery and geospatial data.
----
+
 ## Task
 
 Classify geographic zones into 6 change types (Demolition, Road, Residential, Commercial, Industrial, Mega Projects) using multi-temporal satellite image statistics and geometric features from GeoJSON polygons.
